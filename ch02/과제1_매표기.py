@@ -4,6 +4,7 @@ time = 0
 age = 0
 discount = 0
 customer = ""
+price_dis = 0
 
 while True: #반복
     try:
@@ -47,16 +48,19 @@ while True:
         price_dis = int(price * 0.8)
         discount = int(price * 0.2)
     else :
-        discount = "해당없음"
+        price_dis = price
     break
 
 print("=" * 30)
-print("     한빛시네마  입장권")
+print("      한빛시네마  입장권")
 print("-" * 30)
-print(f"관람객   : {customer} ({age}세)")
-print(f"상영 시각 :{time}시")
+print(f"관람객    : {customer} ({age}세)")
+print(f"상영 시각 : {time:02d}시")
 print(f"기본 요금 : {price:,}원")
-print(f"조조 할인 : {discount:,}원")
+if discount == 0:
+    print(f"조조 할인 : 해당없음")
+else:
+    print(f"조조 할인 : {discount:,}원")
 print("-" * 30)
-print(f"결재 금액 : {price_dis:,}원")
+print(f"결제 금액 : {price_dis:,}원")
 print("=" * 30)
