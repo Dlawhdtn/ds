@@ -10,7 +10,7 @@ while True: #반복
     try:
         age = int(input("나이를 입력하세요 :").strip())
     except ValueError: # 숫자가 아닐 경우 경고 후 되묻기
-        print("숫자만 입력하세요.")
+        print("정수만 입력하세요.")
         continue
     if age < 0 :
         print("-를 빼고 다시 입력하세요.")
